@@ -1,4 +1,4 @@
-Describes the branching strategy of this repository
+Describes the branching strategy of this repository.
 
 ## master (Dart dev, package prereleases / Dart beta, package previews)
 
